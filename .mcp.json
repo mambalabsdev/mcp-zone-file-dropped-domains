@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-zone-file-dropped-domains": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-zone-file-dropped-domains"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "mcp-zone-file-dropped-domains",
+  "displayName": "Dropped Domains from ICANN Zone Files",
+  "version": "1.0.0",
+  "description": "MCP server for Dropped Domains from ICANN Zone Files. Daily dropped and new domains from CZDS zone snapshots on your own ICANN account. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "expired domains",
+    "dropped domains",
+    "domain drops",
+    "zone file",
+    "czds",
+    "newly registered domains",
+    "domain investing"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "expired domains",
+    "dropped domains",
+    "domain drops",
+    "zone file",
+    "czds",
+    "newly registered domains",
+    "domain investing"
+  ],
+  "mcpServers": ".mcp.json"
+}

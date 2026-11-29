@@ -1,0 +1,37 @@
+{
+  "manifest_version": "0.3",
+  "name": "mcp-zone-file-dropped-domains",
+  "version": "1.0.0",
+  "description": "MCP server for Dropped Domains from ICANN Zone Files. Daily dropped and new domains from CZDS zone snapshots on your own ICANN account. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "build/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/build/index.js"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  },
+  "user_config": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API Token",
+      "description": "Apify API token for running the actor",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}
