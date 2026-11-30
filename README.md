@@ -1,6 +1,6 @@
 # Dropped Domains from ICANN Zone Files MCP Server
 
-[![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-zone-file-dropped-domains)](https://www.npmjs.com/package/@mambalabsdev/mcp-zone-file-dropped-domains) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-zone-file-dropped-domains)](https://github.com/mambalabsdev/mcp-zone-file-dropped-domains/blob/main/LICENSE)
+[![MCP Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0%2Fservers%3Fsearch%3Dcom.mambabuilt%252Fmcp-zone-file-dropped-domains%26limit%3D1&query=%24.servers%5B0%5D._meta%5B%22io.modelcontextprotocol.registry%2Fofficial%22%5D.status&label=mcp%20registry&color=blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.mambabuilt/mcp-zone-file-dropped-domains&limit=1) [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-zone-file-dropped-domains)](https://www.npmjs.com/package/@mambalabsdev/mcp-zone-file-dropped-domains) [![npm downloads](https://img.shields.io/npm/dm/@mambalabsdev/mcp-zone-file-dropped-domains)](https://www.npmjs.com/package/@mambalabsdev/mcp-zone-file-dropped-domains) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-zone-file-dropped-domains)](https://github.com/mambalabsdev/mcp-zone-file-dropped-domains/blob/main/LICENSE)
 
 An MCP server for the Mamba Labs Dropped Domains from ICANN Zone Files actor on Apify. Daily dropped domains from ICANN zone files, on your own CZDS account.
 
