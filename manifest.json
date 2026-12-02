@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-zone-file-dropped-domains",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Dropped Domains from ICANN Zone Files. Daily dropped and new domains from CZDS zone snapshots on your own ICANN account. Runs on Apify.",
   "author": {
     "name": "Mamba Labs"
