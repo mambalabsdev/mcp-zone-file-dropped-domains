@@ -1,0 +1,49 @@
+{
+  "name": "mamba-zone-file-dropped-domains",
+  "displayName": "Dropped Domains from ICANN Zone Files",
+  "version": "1.0.3",
+  "description": "MCP server for Dropped Domains from ICANN Zone Files. Daily dropped and new domains from CZDS zone snapshots on your own ICANN account. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/zone-file-dropped-domains",
+  "repository": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "expired domains",
+    "dropped domains",
+    "domain drops",
+    "zone file",
+    "czds",
+    "newly registered domains",
+    "domain investing"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/zone-file-dropped-domains",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-zone-file-dropped-domains": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-zone-file-dropped-domains@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
