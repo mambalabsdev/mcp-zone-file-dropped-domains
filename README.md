@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Dropped Domains from ICANN Zone Files actor on 
 
 ## What it does
 
-Give TLDs and your ICANN CZDS sign in. The actor downloads each approved zone file, reads the registered names, and compares them with the snapshot your previous run saved in your own Apify store. It returns one row per name that left the zone, and per new name on request. The first run of a zone saves the snapshot and returns no domain rows. CZDS allows one download per zone per 24 hours, and the actor enforces it.
+Give TLDs and your ICANN CZDS sign in. The actor downloads each approved zone file, reads the registered names, and compares them with the snapshot your previous run saved in your own Apify store. It returns one row per name that left the zone, and per new name on request. Each domain row carries the name without its TLD, its length, and hyphen, digit, and IDN flags. The first run of a zone saves the snapshot and returns no domain rows. CZDS allows one download per zone per 24 hours, and the actor enforces it.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

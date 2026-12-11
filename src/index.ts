@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find dropped domains from ICANN zone files",
     description:
-      "Give the TLDs your own ICANN CZDS account is approved for, plus the account email and password. The first run saves a snapshot of each zone file; each later run, 24 hours or more apart, returns one row per domain name that left the zone since the snapshot before, and new registrations when asked. Zone files you host yourself work through zone_file_urls. Pay per event on Apify: 0.0015 USD per dropped domain and 0.03 USD per started 10 MB of zone file read.",
+      "Give the TLDs your own ICANN CZDS account is approved for, plus the account email and password. The first run saves a snapshot of each zone file; each later run, 24 hours or more apart, returns one row per domain name that left the zone since the snapshot before, and new registrations when asked. Each domain row carries the name without its TLD, its length, and hyphen, digit, and IDN flags. Zone files you host yourself work through zone_file_urls. Pay per event on Apify: 0.0015 USD per dropped domain and 0.03 USD per started 10 MB of zone file read.",
     annotations: {
       title: "Find dropped domains from ICANN zone files",
       readOnlyHint: true,
